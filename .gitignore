@@ -1,0 +1,61 @@
+# Compiled Java & Maven artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Node.js, React, and Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment secrets and private local config
+.env
+.env.*
+!.env.example
+!.env.*.example
+application-local*.properties
+application-secret*.properties
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+id_rsa*
+id_ed25519*
+
+# Database dumps and local database files
+*.sql
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+.settings/
+.project
+.classpath
+.factorypath
+
+# Logs, temporary scan output, and uploaded artifacts
+*.log
+*.tmp
+logs/
+tmp/
+uploads/
+backend/uploads/
+.DS_Store
+Thumbs.db
